@@ -1,0 +1,9 @@
+name = "chopline"
+main = "dist/worker.mjs"
+compatibility_date = "2026-12-31"
+workers_dev = true
+
+[[d1_databases]]
+binding = "DB"
+database_name = "chopline-db"
+database_id = "07e6f01f-7cee-469c-8982-d2ba6c7cb711"
