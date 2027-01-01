@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0f100d">
+  <meta name="description" content="Chopline is a free browser loop slicer and 8-pad sampler. Drop a WAV or MP3, cut it, play pads, render WAVs, and share the recipe.">
+  <title>Chopline — free browser loop slicer + 8-pad sampler</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#sampler">Skip to the sampler</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="/" aria-label="Chopline home">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+          <rect x="1" y="1" width="30" height="30" rx="7" fill="#d8ff45"></rect>
+          <path d="M7.5 23 18.5 8h5.5L13 23H7.5Z" fill="#10110d"></path>
+          <path d="M15.5 26 23 15h4.5L20 26h-4.5Z" fill="#10110d"></path>
+        </svg>
+        <span class="brand-word">CHOPLINE</span>
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="/" data-nav="sampler">Sampler</a>
+        <a href="/picks" data-nav="picks">Picks</a>
+        <a href="/#about">How it works</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap" id="main">
+    <div id="view-home">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-mark" aria-hidden="true"></span>Browser loop slicer + 8-pad sampler</p>
+          <h1 id="hero-title">Cut the loop.<br><span class="accent">Hit the pads.</span><br>Keep the bounce.</h1>
+          <p class="hero-lede">Drop in a WAV or MP3. Chopline finds the hits, lets you move the cuts, and turns one loop into a playable 8-pad kit. No signup. No upload. The audio work stays in your browser.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#sampler">Open the sampler</a>
+            <a class="btn btn-ghost" href="/picks">Browse public picks</a>
+          </div>
+          <p class="warning-line" role="note">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4Z" fill="currentColor"></path><path d="M16 8.5c1.3 1.9 1.3 5.1 0 7M19 6c2.7 3.3 2.7 8.7 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path></svg>
+            <span>Audio warning: loud sounds can hurt your ears. Turn your volume down before you play a pad.</span>
+          </p>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="hero-plate">
+            <div class="plate-top">
+              <span>LOOP SURGERY / 001</span>
+              <span class="plate-local">ON-DEVICE</span>
+            </div>
+            <div class="plate-screen">
+              <svg viewBox="0 0 480 180" preserveAspectRatio="none">
+                <defs>
+                  <linearGradient id="hero-glow" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0" stop-color="#d8ff45" stop-opacity=".14"></stop>
+                    <stop offset="1" stop-color="#d8ff45" stop-opacity="0"></stop>
+                  </linearGradient>
+                </defs>
+                <rect x="0" y="0" width="480" height="180" fill="url(#hero-glow)"></rect>
+                <g stroke="#f3f0e4" stroke-width="5" stroke-linecap="round" opacity=".86">
+                  <path d="M22 90V82 M33 90V74 M44 90V64 M55 90V78 M66 90V54 M77 90V68 M88 90V86"></path>
+                  <path d="M111 90V82 M122 90V70 M133 90V60 M144 90V76 M155 90V48 M166 90V64 M177 90V84"></path>
+                  <path d="M200 90V80 M211 90V72 M222 90V58 M233 90V74 M244 90V44 M255 90V62 M266 90V82"></path>
+                  <path d="M289 90V84 M300 90V68 M311 90V54 M322 90V78 M333 90V50 M344 90V66 M355 90V86"></path>
+                  <path d="M378 90V80 M389 90V70 M400 90V60 M411 90V74 M422 90V46 M433 90V64 M444 90V84 M455 90V76"></path>
+                </g>
+                <g stroke="#d8ff45" stroke-width="2">
+                  <path d="M96 16V164 M188 16V164 M277 16V164 M366 16V164"></path>
+                </g>
+                <g fill="#d8ff45">
+                  <rect x="90" y="12" width="12" height="18" rx="6"></rect>
+                  <rect x="182" y="12" width="12" height="18" rx="6"></rect>
+                  <rect x="271" y="12" width="12" height="18" rx="6"></rect>
+                  <rect x="360" y="12" width="12" height="18" rx="6"></rect>
+                </g>
+                <g fill="#10110d" font-family="ui-monospace, monospace" font-size="10" font-weight="700" text-anchor="middle">
+                  <text x="96" y="25">1</text>
+                  <text x="188" y="25">2</text>
+                  <text x="277" y="25">3</text>
+                  <text x="366" y="25">4</text>
+                </g>
+                <g fill="#d8ff45" font-family="ui-monospace, monospace" font-size="11" font-weight="700">
+                  <text x="20" y="148">SLICE 01</text>
+                  <text x="111" y="148">SLICE 02</text>
+                  <text x="200" y="148">SLICE 03</text>
+                  <text x="289" y="148">SLICE 04</text>
+                  <text x="378" y="148">SLICE 05</text>
+                </g>
+              </svg>
+            </div>
+            <div class="plate-bottom">
+              <span><strong>8</strong> PADS</span>
+              <span><strong>16</strong> STEPS</span>
+              <span><strong>0</strong> SIGNUP</span>
+            </div>
+          </div>
+          <p class="hero-art-note">One loop in. A kit out.</p>
+        </div>
+      </section>
+
+      <section class="sampler" id="sampler" aria-label="Chopline sampler">
+        <section id="share-panel" class="share-panel" aria-label="Shared chop pack" hidden></section>
+
+        <div class="panel load-panel" id="load-panel">
+          <div class="panel-head">
+            <div>
+              <p class="section-label">00 / LOAD</p>
+              <h2>Bring a loop</h2>
+            </div>
+            <p class="hint">1 to 30 seconds. Decoded on this device.</p>
+          </div>
+          <div class="dropzone" id="dropzone">
+            <input id="file-input" class="visually-hidden" type="file" accept="audio/*,.wav,.mp3,.m4a,.aac,.ogg,.oga,.flac,.opus,.webm">
+            <div class="drop-icon" aria-hidden="true">
+              <svg viewBox="0 0 40 40"><path d="M20 6v20M11 15l9-9 9 9M6 27v5a3 3 0 0 0 3 3h22a3 3 0 0 0 3-3v-5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+            </div>
+            <div class="drop-copy">
+              <strong id="drop-title">Drop a loop here</strong>
+              <span id="drop-hint">WAV, MP3, or anything your browser can decode. You can also paste a file with Ctrl+V on desktop.</span>
+            </div>
+            <label for="file-input" class="btn btn-primary file-btn" id="file-btn">Choose audio file</label>
+          </div>
+          <p class="load-status" id="load-status" role="status">No loop loaded yet.</p>
+        </div>
+
+        <div class="panel wave-panel" id="wave-panel">
+          <div class="panel-head wave-head">
+            <div>
+              <p class="section-label">01 / CUT</p>
+              <h2>Waveform</h2>
+            </div>
+            <div class="wave-tools">
+              <button id="auto-slice-btn" type="button" class="btn btn-small" disabled>Auto slice</button>
+              <button id="add-cut-btn" type="button" class="btn btn-small" disabled>+ Add cut</button>
+              <button id="remove-cut-btn" type="button" class="btn btn-small" disabled>Remove cut</button>
+              <button id="snap-btn" type="button" class="btn btn-small toggle" aria-pressed="true" disabled>Snap: on</button>
+            </div>
+          </div>
+          <div class="sens-row" id="sens-row" hidden>
+            <label for="sensitivity">Sensitivity</label>
+            <input type="range" id="sensitivity" min="0" max="100" step="1" value="55" disabled>
+            <output id="sensitivity-out" for="sensitivity">55</output>
+          </div>
+          <div class="wave-stage" id="wave-stage">
+            <canvas id="waveform" role="img" aria-label="Loop waveform. Load a loop to see it."></canvas>
+            <div class="wave-empty" id="wave-empty">
+              <span class="wave-empty-mark" aria-hidden="true"></span>
+              <span>Your loop appears here</span>
+            </div>
+          </div>
+          <div class="wave-foot">
+            <p class="hint" id="wave-hint">Load a loop to find slice points.</p>
+            <p class="slice-readout" id="slice-readout">0 slices</p>
+          </div>
+        </div>
+
+        <div class="work-grid">
+          <div class="deck">
+            <div class="panel pads-panel">
+              <div class="panel-head">
+                <div>
+                  <p class="section-label">02 / PLAY</p>
+                  <h2>Pads</h2>
+                </div>
+                <p class="hint key-hint">Keys <kbd>A</kbd>–<kbd>K</kbd> play pads. Tap a pad to select it for pattern edits.</p>
+              </div>
+              <div class="pads" id="pads" role="group" aria-label="8 performance pads"></div>
+            </div>
+
+            <div class="panel seq-panel">
+              <div class="panel-head">
+                <div>
+                  <p class="section-label">03 / PATTERN</p>
+                  <h2>16-step sequencer</h2>
+                </div>
+                <div class="seq-actions">
+                  <button id="clear-pattern-btn" type="button" class="btn btn-small" disabled>Clear</button>
+                  <button id="play-btn" type="button" class="btn btn-primary play-btn" disabled>
+                    <span class="play-icon" id="play-icon" aria-hidden="true">▶</span>
+                    <span id="play-btn-label">Play pattern</span>
+                  </button>
+                </div>
+              </div>
+              <p class="hint" id="seq-hint">Tap a pad, then tap steps to place it. Tap a placed step again to clear it.</p>
+              <div class="steps" id="steps" role="group" aria-label="16-step pattern"></div>
+            </div>
+
+            <div class="panel transport-panel">
+              <div class="panel-head">
+                <div>
+                  <p class="section-label">04 / FEEL</p>
+                  <h2>Loop &amp; motion</h2>
+                </div>
+                <p class="readout-big" id="loop-readout">2.00 s</p>
+              </div>
+              <div class="control-grid">
+                <div class="field">
+                  <span class="field-label" id="loop-mode-label">Loop length</span>
+                  <div class="segmented" role="group" aria-labelledby="loop-mode-label">
+                    <button type="button" class="seg is-active" data-loop-mode="bars" aria-pressed="true">Bars</button>
+                    <button type="button" class="seg" data-loop-mode="seconds" aria-pressed="false">Seconds</button>
+                  </div>
+                </div>
+                <div class="field" id="bars-field">
+                  <label class="field-label" for="bars-input">Length in bars</label>
+                  <select id="bars-input">
+                    <option value="1" selected>1 bar</option>
+                    <option value="2">2 bars</option>
+                    <option value="4">4 bars</option>
+                  </select>
+                </div>
+                <div class="field" id="seconds-field" hidden>
+                  <label class="field-label" for="seconds-input">Length in seconds <output id="seconds-out" for="seconds-input">2.0</output></label>
+                  <input type="range" id="seconds-input" min="1" max="30" step="0.1" value="2">
+                </div>
+                <div class="field" id="bpm-field">
+                  <label class="field-label" for="bpm-input">BPM <output id="bpm-out" for="bpm-input">120</output></label>
+                  <input type="range" id="bpm-input" min="60" max="200" step="1" value="120">
+                </div>
+              </div>
+              <p class="hint" id="loop-hint">The 16 steps fill the loop once. Bar length follows BPM.</p>
+            </div>
+          </div>
+
+          <aside class="side" aria-label="Slice and export controls">
+            <div class="panel slice-panel">
+              <div class="panel-head">
+                <div>
+                  <p class="section-label">05 / SHAPE</p>
+                  <h2>Selected slice</h2>
+                </div>
+                <span class="chip" id="selected-slice-chip">—</span>
+              </div>
+              <p class="slice-info" id="slice-info">Load a loop to edit a slice.</p>
+              <div class="field">
+                <label class="field-label" for="slice-gain">Gain <output id="slice-gain-out" for="slice-gain">100%</output></label>
+                <input type="range" id="slice-gain" min="0" max="150" step="1" value="100" disabled>
+              </div>
+              <div class="field">
+                <label class="field-label" for="slice-nudge">Nudge <output id="slice-nudge-out" for="slice-nudge">0 ms</output></label>
+                <input type="range" id="slice-nudge" min="-100" max="100" step="1" value="0" disabled>
+              </div>
+              <button type="button" id="reverse-btn" class="btn btn-toggle-wide" aria-pressed="false" disabled>Reverse: off</button>
+              <p class="hint">Nudge slides this slice's audio earlier or later. It can overlap its neighbour.</p>
+            </div>
+
+            <div class="panel sound-panel">
+              <div class="panel-head">
+                <div>
+                  <p class="section-label">06 / PITCH + SPEED</p>
+                  <h2>Global sound</h2>
+                </div>
+              </div>
+              <div class="field">
+                <label class="field-label" for="pitch-input">Pitch <output id="pitch-out" for="pitch-input">0 st</output></label>
+                <input type="range" id="pitch-input" min="-12" max="12" step="1" value="0" disabled>
+              </div>
+              <div class="field">
+                <label class="field-label" for="speed-input">Speed <output id="speed-out" for="speed-input">1.00×</output></label>
+                <input type="range" id="speed-input" min="0.5" max="2" step="0.01" value="1" disabled>
+              </div>
+              <div class="field">
+                <label class="field-label" for="swing-input">Swing <output id="swing-out" for="swing-input">0%</output></label>
+                <input type="range" id="swing-input" min="0" max="60" step="1" value="0" disabled>
+              </div>
+              <p class="hint">Pitch and speed work apart. Swing delays every second step.</p>
+            </div>
+
+            <div class="panel export-panel">
+              <div class="panel-head">
+                <div>
+                  <p class="section-label">07 / BOUNCE</p>
+                  <h2>Render &amp; export</h2>
+                </div>
+              </div>
+              <div class="export-actions">
+                <button id="render-btn" type="button" class="btn btn-primary btn-block" disabled>Render pattern WAV</button>
+                <button id="record-btn" type="button" class="btn btn-record btn-block" disabled>
+                  <span class="rec-dot" aria-hidden="true"></span>
+                  <span id="record-btn-label">Record pads</span>
+                </button>
+                <button id="slice-pack-btn" type="button" class="btn btn-block" disabled>Export slice pack (.zip)</button>
+              </div>
+              <p class="hint" id="export-hint">Place steps to render a pattern. Record pads for a live take, up to one loop long.</p>
+              <p class="export-status" id="export-status" role="status"></p>
+            </div>
+
+            <div class="panel save-panel">
+              <div class="panel-head">
+                <div>
+                  <p class="section-label">08 / SAVE</p>
+                  <h2>Share the recipe</h2>
+                </div>
+              </div>
+              <label class="field-label" for="pack-name">Pack name</label>
+              <input id="pack-name" class="text-input" type="text" maxlength="64" placeholder="My chop pack" autocomplete="off" disabled>
+              <button id="save-pack-btn" type="button" class="btn btn-block" disabled>Save chop pack</button>
+              <p class="hint">Saves the cuts, pattern and settings — no audio. One audio hash gets one pack in the registry.</p>
+              <div id="save-result" class="save-result" hidden></div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="about" id="about" aria-labelledby="about-title">
+        <div class="about-head">
+          <p class="section-label">PLAIN WORDS</p>
+          <h2 id="about-title">A loop slicer that stays in your browser.</h2>
+          <p class="about-lede">Chopline takes one short loop and turns it into a kit you can play. It needs no account, and it does not upload your audio.</p>
+        </div>
+        <ol class="about-steps">
+          <li>
+            <span class="about-num">01</span>
+            <h3>Drop in a loop</h3>
+            <p>Pick a WAV, MP3, or any audio file your browser can decode. The loop must be 1 to 30 seconds long. Chopline draws the full waveform.</p>
+          </li>
+          <li>
+            <span class="about-num">02</span>
+            <h3>Let it find the hits</h3>
+            <p>Auto slice uses changes in volume to mark likely hits. Move the sensitivity to find more or fewer. Drag any cut line to move it, tap the waveform to add a cut, or keep Snap on to land on a 16-step grid.</p>
+          </li>
+          <li>
+            <span class="about-num">03</span>
+            <h3>Play the pads</h3>
+            <p>Eight pads map to keys A to K and to touch. Select a pad, then place it on the 16-step row. Shape each slice with reverse, gain, and nudge. Shape the whole kit with pitch, speed, swing, and loop length.</p>
+          </li>
+          <li>
+            <span class="about-num">04</span>
+            <h3>Keep what you make</h3>
+            <p>Render the pattern or a recorded pad take to WAV. Export a slice pack as a ZIP of separate WAV files. Save the recipe to get a share link, and find new packs on the public picks page.</p>
+          </li>
+        </ol>
+        <div class="about-foot">
+          <p>Your audio never leaves this browser. When you save a pack, only the name, cuts, pattern, and settings go to the server. A share link is a recipe, not a recording, so the other person loads the same loop on their device.</p>
+          <p class="credit">Built by Smoke Mix Lab. <a href="https://smokemixlab.org" rel="noopener">smokemixlab.org</a></p>
+        </div>
+      </section>
+    </div>
+
+    <section id="view-picks" class="picks-view" aria-labelledby="picks-title" hidden>
+      <div class="page-head">
+        <p class="section-label">PUBLIC PICKS</p>
+        <h1 id="picks-title">Newest saved packs.</h1>
+        <p class="page-lede">Each pick is a recipe: cuts, pattern, and sound settings. No audio is stored. Open a pack, then load the same loop on your device to use it.</p>
+      </div>
+      <div class="stats-strip" id="picks-stats" aria-label="Usage counters">
+        <p class="state-inline">Loading counters…</p>
+      </div>
+      <div id="picks-list" class="picks-grid" aria-live="polite">
+        <p class="state-panel">Loading picks…</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p><strong>CHOPLINE</strong> <span class="footer-dot">/</span> Free browser loop slicer</p>
+      <p><a href="/picks">Public picks</a><span class="footer-dot">/</span><a href="https://github.com/smxkeplugg-oss/chopline" rel="noopener">Source on GitHub</a></p>
+    </div>
+  </footer>
+
+  <div id="drop-overlay" class="drop-overlay" hidden aria-hidden="true">
+    <div class="drop-overlay-card">
+      <span class="drop-overlay-mark">＋</span>
+      <strong>Drop to load your loop</strong>
+      <span>WAV, MP3, or another audio file · 1–30 seconds</span>
+    </div>
+  </div>
+
+  <div id="sr-status" class="visually-hidden" aria-live="polite" role="status"></div>
+
+  <noscript>
+    <div class="noscript-note">Chopline needs JavaScript to decode and play audio in your browser.</div>
+  </noscript>
+</body>
+</html>
